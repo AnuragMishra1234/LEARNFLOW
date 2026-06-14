@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymupdf
+pgvector
+psycopg2-binary
+google-generativeai
+python-dotenv
+requests
+python-multipart
